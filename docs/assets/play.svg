@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" role="img" aria-label="Play on fantafort.com">
+  <title>Play on fantafort.com</title>
+  <rect width="300" height="60" rx="10" fill="#8b42f5"/>
+  <path d="M30 21l15 9-15 9z" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#ffffff">
+    <text x="166" y="27" font-size="16" font-weight="600">Play on fantafort.com</text>
+    <text x="166" y="45" font-size="11.5">Fantasy Fortnite · alpha</text>
+  </g>
+</svg>

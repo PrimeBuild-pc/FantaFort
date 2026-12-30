@@ -8,23 +8,26 @@
   <img src="docs/assets/live-data.svg" alt="Alpha with live tournament data" width="760" />
 
   <p>
-    <a href="https://github.com/PrimeBuild-pc/FantaFort/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/PrimeBuild-pc/FantaFort?style=plastic&amp;logo=git&amp;logoColor=white"></a>
-    <a href="https://github.com/PrimeBuild-pc/FantaFort/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PrimeBuild-pc/FantaFort?style=plastic&amp;logo=github"></a>
-    <a href="https://github.com/PrimeBuild-pc/FantaFort/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/PrimeBuild-pc/FantaFort?style=plastic&amp;logo=github"></a>
+    <a href="https://fantafort.com"><img src="docs/assets/play.svg" alt="Play on fantafort.com" width="300" height="60"></a>
   </p>
   <p>
-    <a href="https://fantafort.com"><img alt="Website" src="https://img.shields.io/badge/website-fantafort.com-00d8ff?style=plastic"></a>
-    <a href="https://github.com/PrimeBuild-pc/FantaFort/actions/workflows/revival-ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/FantaFort/revival-ci.yml?branch=main&amp;style=plastic&amp;logo=githubactions&amp;label=CI"></a>
-    <a href="https://github.com/PrimeBuild-pc/FantaFort/actions/workflows/codeql.yml"><img alt="CodeQL" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/FantaFort/codeql.yml?branch=main&amp;style=plastic&amp;logo=github&amp;label=CodeQL"></a>
-    <img alt="Alpha" src="https://img.shields.io/badge/status-alpha-f59e0b?style=plastic">
-    <img alt="Proprietary license" src="https://img.shields.io/badge/license-proprietary-8b5cf6?style=plastic">
+    <a href="https://github.com/PrimeBuild-pc/FantaFort/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/PrimeBuild-pc/FantaFort?logo=git&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5"></a>
+    <a href="https://github.com/PrimeBuild-pc/FantaFort/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PrimeBuild-pc/FantaFort?logo=github&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5"></a>
+    <a href="https://github.com/PrimeBuild-pc/FantaFort/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/PrimeBuild-pc/FantaFort?logo=github&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5"></a>
   </p>
   <p>
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6-3178C6?style=plastic&amp;logo=typescript&amp;logoColor=white">
-    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-111111?style=plastic&amp;logo=nextdotjs&amp;logoColor=white">
-    <img alt="React" src="https://img.shields.io/badge/React-19-087EA4?style=plastic&amp;logo=react&amp;logoColor=white">
-    <img alt="Supabase" src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=plastic&amp;logo=supabase&amp;logoColor=white">
-    <a href="SECURITY.md"><img alt="Security policy" src="https://img.shields.io/badge/security-policy-2ea44f?style=plastic&amp;logo=github"></a>
+    <a href="https://fantafort.com"><img alt="Website" src="https://img.shields.io/badge/website-fantafort.com-00d8ff?style=flat-square&labelColor=0f0a1f&color=8b42f5"></a>
+    <a href="https://github.com/PrimeBuild-pc/FantaFort/actions/workflows/revival-ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/FantaFort/revival-ci.yml?branch=main&amp;logo=githubactions&amp;label=CI&amp;style=flat-square&amp;labelColor=0f0a1f&amp;logoColor=8b42f5"></a>
+    <a href="https://github.com/PrimeBuild-pc/FantaFort/actions/workflows/codeql.yml"><img alt="CodeQL" src="https://img.shields.io/github/actions/workflow/status/PrimeBuild-pc/FantaFort/codeql.yml?branch=main&amp;logo=github&amp;label=CodeQL&amp;style=flat-square&amp;labelColor=0f0a1f&amp;logoColor=8b42f5"></a>
+    <img alt="Alpha" src="https://img.shields.io/badge/status-alpha-f59e0b?style=flat-square&labelColor=0f0a1f&color=8b42f5">
+    <img alt="Proprietary license" src="https://img.shields.io/badge/license-proprietary-8b5cf6?style=flat-square&labelColor=0f0a1f&color=8b42f5">
+  </p>
+  <p>
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5">
+    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-111111?logo=nextdotjs&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5">
+    <img alt="React" src="https://img.shields.io/badge/React-19-087EA4?logo=react&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5">
+    <img alt="Supabase" src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?logo=supabase&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5">
+    <a href="SECURITY.md"><img alt="Security policy" src="https://img.shields.io/badge/security-policy-2ea44f?logo=github&amp;style=flat-square&amp;labelColor=0f0a1f&amp;color=8b42f5&amp;logoColor=8b42f5"></a>
   </p>
 </div>
 
