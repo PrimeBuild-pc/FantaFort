@@ -627,6 +627,8 @@ tbody tr:hover { background:rgba(32,168,255,.08); }
   .market-overview { grid-template-columns:1fr 1fr; }.mover-tape { grid-column:1/-1; }
   .advanced-chart > header { align-items:start; flex-direction:column; }.chart-canvas { height:280px; }
   .chart-controls { width:100%; justify-content:space-between; }.asset-fundamentals { grid-template-columns:1fr 1fr; }
+  .chart-axis { font-size:11px; }.chart-summary,.chart-caption { font-size:.72rem; }
+  .chart-controls button { min-height:40px; font-size:.72rem; }.chart-tooltip { max-width:calc(100% - 1rem); }
   .market-toolbar.advanced { align-items:stretch; flex-direction:column; }.filter-tabs { overflow:auto; }
   .market-toolbar.advanced > label:last-child { width:100%; }
   .trading-lower { grid-template-columns:1fr; }
